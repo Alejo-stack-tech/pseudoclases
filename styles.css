@@ -1,0 +1,23 @@
+button {
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkblue;
+}
+
+.mensaje {
+      display: none;
+      padding: 10px;
+      background-color: #f1c40f;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+
+    #mostrar:target {
+      display: block;
+    }
